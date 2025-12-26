@@ -1,0 +1,4 @@
+package-lock.json
+Dockerfile
+node_modules
+dist
